@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Undangan Pembeatan | Nursin Tolingguhu</title>
+    <title>Walimatul Tasyakur | Nursin Tolingguhu</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<audio id="bgMusic" loop>
-    <source src="music/lagu-rohani.mp3" type="audio/mpeg">
+<audio id="bgMusic" loop preload="metadata">
+    <source src="music/sholawat.mp3" type="audio/mpeg">
 </audio>
 
 <div class="cover" id="cover">
     <div class="overlay">
         <h3>Undangan</h3>
-        <h1>Ibadah Pembeatan</h1>
+        <h1>Walimatul Tasyakur</h1>
 
         <div class="photo-container">
             <img src="images/nursin.jpg" alt="Foto Nursin Tolingguhu" class="cover-photo">
@@ -30,7 +30,7 @@
             <div id="guestName">Nama Tamu</div>
         </div>
 
-        <button class="open-btn" onclick="openInvitation()">
+        <button type="button" class="open-btn" onclick="openInvitation()">
             💌 Buka Undangan
         </button>
     </div>
@@ -39,10 +39,11 @@
 <section id="content" class="content-hidden">
 
     <div class="section main-intro">
-        <p class="quote">Syalom / Salam Sejahtera</p>
+        <h2 class="arabic">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</h2>
+        <p class="quote">Assalamu'alaikum Warahmatullahi Wabarakatuh</p>
         <p>
-            Dengan kasih karunia Tuhan, kami mengundang Bapak/Ibu/Saudara/i
-            untuk hadir dan bersekutu dalam ibadah pembeatan:
+            Dengan memohon rahmat dan ridha Allah SWT, kami mengundang Bapak/Ibu/Saudara/i
+            untuk hadir dalam acara walimatul tasyakur:
         </p>
 
         <div class="profile-box">
@@ -52,7 +53,7 @@
             <p class="child-status">Anak Pertama</p>
         </div>
 
-        <p>Putra/Putri dari pasangan:</p>
+        <p>Dari pasangan:</p>
         <div class="parents">
             <h4>Bapak Ridwan Ishak</h4>
             <p>&</p>
@@ -77,9 +78,9 @@
     </div>
 
     <div class="section location-box">
-        <h2>Lokasi Ibadah</h2>
+        <h2>Lokasi Acara</h2>
         <p class="address">
-            <strong>[Nama Gereja / Gedung]</strong><br>
+            <strong>[Nama Tempat / Rumah / Gedung]</strong><br>
             [Alamat Jalan / Dusun / Desa]<br>
             [Kecamatan, Kabupaten/Kota]<br>
             <span class="sub-address">([Catatan Lokasi Tambahan])</span>
@@ -89,7 +90,7 @@
             <div class="map-icon">📍</div>
             <h3>Petunjuk Rute / Maps</h3>
             <p>Ketuk tombol di bawah untuk membuka peta lokasi dan panduan perjalanan langsung via aplikasi Google Maps.</p>
-            <a class="btn maps-btn" href="[LINK_GOOGLE_MAPS_BARU]" target="_blank" rel="noopener noreferrer">
+            <a class="btn maps-btn" href="https://maps.app.goo.gl/CJdXixZDXKBHw1R49" target="_blank" rel="noopener noreferrer">
                 Buka Google Maps
             </a>
         </div>
@@ -98,15 +99,15 @@
     <div class="section rsvp-box">
         <h2>Konfirmasi Kehadiran</h2>
         <p>Silakan konfirmasi kehadiran Anda melalui tombol WhatsApp di bawah ini:</p>
-        <a class="btn wa-btn" href="https://wa.me/[NOMOR_WA_628xxx]?text=Halo%20saya%20akan%20hadir%20di%20ibadah%20pembeatan%20Nursin%20Tolingguhu" target="_blank" rel="noopener noreferrer">
+        <a class="btn wa-btn" href="https://wa.me/6282296663670?text=Assalamu%27alaikum%2C%20saya%20akan%20hadir%20di%20walimatul%20tasyakur%20Nursin%20Tolingguhu" target="_blank" rel="noopener noreferrer">
             💬 Konfirmasi Via WhatsApp
         </a>
     </div>
 
     <div class="section blessing-prayer">
-        <h2>Firman & Doa</h2>
+        <h2>Doa Restu</h2>
         <p class="quote italic">
-            "Semoga Tuhan memberkati, menuntun, dan meneguhkan iman Nursin Tolingguhu dalam setiap langkah hidupnya."
+            "Semoga Allah SWT melimpahkan keberkahan, kesehatan, dan kebaikan kepada Nursin Tolingguhu serta keluarga. Aamiin Ya Rabbal 'Alamin."
         </p>
     </div>
 
@@ -122,7 +123,7 @@
 
     <footer>
         <h3>Terima Kasih</h3>
-        <p>Merupakan suatu sukacita dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
+        <p>Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir.</p>
         <div class="family-closing">
             <h2>Keluarga Besar</h2>
             <p><strong>Bapak Ridwan Ishak</strong><br>&<br><strong>Ibu Elis Wolango</strong></p>
@@ -131,7 +132,7 @@
 
 </section>
 
-<button class="music-btn hidden" id="musicBtn" onclick="toggleMusic()">
+<button type="button" class="music-btn hidden" id="musicBtn" onclick="toggleMusic()" aria-label="Putar atau jeda musik">
     🎵
 </button>
 
